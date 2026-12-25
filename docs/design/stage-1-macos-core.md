@@ -35,7 +35,7 @@ Stage 1 is for local builds with a stable local signing identity, not for handin
 
 ## Roadmap and parity
 
-Each stage gets its own design. Parity means equivalent user-visible behavior.
+Stage 1 is designed here. Later stages are designed per change; see [roadmap.md](roadmap.md). Parity means equivalent user-visible behavior.
 
 | Capability | Stage |
 |---|---|
